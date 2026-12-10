@@ -1,0 +1,35 @@
+================================
+          MARKET STALL          
+================================
+Owner : Ekai
+Stall : Tilapia Stall
+Town  : Kalokol
+Phone : Not available
+================================
+
+PRICE LIST
+Kilograms | Price (KES)
+----------------------
+1 kg      | 250
+2 kg      | 500
+3 kg      | 750
+4 kg      | 1000
+5 kg      | 1250
+6 kg      | 1500
+7 kg      | 1750
+8 kg      | 2000
+9 kg      | 2250
+10 kg      | 2250
+11 kg      | 2475
+12 kg      | 2700
+
+TODAY'S SALES
+Kilograms sold: 14 kg
+Total after discount: KES 3150
+Market advice: Great day!
+
+SOLAR PANEL SAVINGS
+Solar panel cost: KES 12000
+Weekly savings: KES 1500
+Weeks needed: 8
+Savings after 8 weeks: KES 12000
